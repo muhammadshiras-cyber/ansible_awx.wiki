@@ -41,6 +41,22 @@ cat ~/.ssh/id_ed25519_netbox      # PRIVATE key (for AWX)
 
     Add key.
 
+## Try again for cloning repository
+<img width="977" height="147" alt="image" src="https://github.com/user-attachments/assets/17211fe0-b947-4769-a34a-f0b125e72e8d" />
+
+Add new inventory yaml file in VScode workspace
+
+## Post addition check the status of GitHub
+>> Git status
+>>git add .
+>> git commit -m "Netbox Inventory File"
+>>git push origin main
+
+## Go and refresh the gitgub repository dashboard for the changes
+   We should see the inventory file
+
+
+
 ## Configure SSH Credential in AWX
 
 Credentials → Add → Source Control (or Machine for broader use):
@@ -68,6 +84,15 @@ Projects → Edit your project:
     SCM Branch: main
 
     Save → Sync.
+
+<img width="1602" height="752" alt="image" src="https://github.com/user-attachments/assets/c7af412c-629a-4ee8-b55a-ebbaee29e354" />
+
+Source control URL
+<img width="1305" height="542" alt="image" src="https://github.com/user-attachments/assets/64fe01ad-3b28-4489-9de6-7805d1595f80" />
+
+
+
+
 ## AWX Project Sync Flow
 
 text
