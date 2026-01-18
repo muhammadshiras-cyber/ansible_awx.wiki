@@ -1,25 +1,25 @@
-* Login to your Git hub
-* Create a new repository
+### * Login to your Git hub
+### * Create a new repository
 <img width="1600" height="907" alt="image" src="https://github.com/user-attachments/assets/f45496b5-fe25-4aff-a0ec-4343f76ec6d6" />
 
-* Give name (netbox)
-* Seclect as private
+### * Give name (netbox)
+### * Seclect as private
 
 <img width="1068" height="776" alt="image" src="https://github.com/user-attachments/assets/d4f81dce-63f8-4e67-9fa5-ef8568765fcc" />
 
 
-* Try to clone the new repository to local machine workspace using  Visual Studio Code
+### * Try to clone the new repository to local machine workspace using  Visual Studio Code
 copy recopository url from github(ssh)
 
 <img width="1237" height="157" alt="image" src="https://github.com/user-attachments/assets/274a7d54-c87c-4dea-a6d3-9f0b6517b177" />
 
-Open terminal in VS Code
+### Open terminal in VS Code
 
 <img width="1043" height="305" alt="image" src="https://github.com/user-attachments/assets/252f575a-c4ce-48ec-9d96-36959f34a017" />
 
 The error shows a public repository access failure during clone (git@github.com:packetstopurpose/netbox.git), indicating SSH key authentication issues rather than HTTPS/PAT problems. Generate and configure SSH keys specifically for AWX-to-GitHub access to resolve this.​
 
-Generate SSH Key Pair (on AWX host or local machine)
+### Generate SSH Key Pair (on AWX host or local machine)
 
 
 # Create deploy key for repo (no passphrase for automation)
