@@ -28,3 +28,4 @@ Filter by time period or job type for focused monitoring.
 Launch jobs from Templates, monitor via Activity Stream or Workflow Approvals, and use role-based access for teams.​
 Sync projects automatically or manually to pull latest code changes.​
 View real-time logs and reports during execution for quick debugging
+
