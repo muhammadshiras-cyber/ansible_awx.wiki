@@ -29,7 +29,7 @@ ssh-keygen -t ed25519 -C "awx@netbox" -f ~/.ssh/id_ed25519_netbox -N ""
 cat ~/.ssh/id_ed25519_netbox.pub  # PUBLIC key (copy this)
 cat ~/.ssh/id_ed25519_netbox      # PRIVATE key (for AWX)
 
-Add Public Key to GitHub Repository
+## Add Public Key to GitHub Repository
 
     Go to GitHub → packetstopurpose/netbox → Settings → Deploy keys → Add deploy key.
 
@@ -41,7 +41,7 @@ Add Public Key to GitHub Repository
 
     Add key.
 
-Configure SSH Credential in AWX
+## Configure SSH Credential in AWX
 
 Credentials → Add → Source Control (or Machine for broader use):
 
@@ -57,7 +57,7 @@ Credentials → Add → Source Control (or Machine for broader use):
 
     Save.
 
-Update Project with SSH URL
+## Update Project with SSH URL
 
 Projects → Edit your project:
 
@@ -68,7 +68,7 @@ Projects → Edit your project:
     SCM Branch: main
 
     Save → Sync.
-AWX Project Sync Flow
+## AWX Project Sync Flow
 
 text
 1. AWX Project → SSH Credential → Private Key
