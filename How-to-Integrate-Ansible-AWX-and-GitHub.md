@@ -8,6 +8,34 @@ GitHub repository ready
 
 For private repos: GitHub PAT (Personal Access Token) or SSH deploy key.
 
+## Before move to Git hub Create a organizations & user
+
+Create Organization
+
+Navigate to Organizations in the left sidebar → Add.
+
+    Name: Enter a name like "Netbox-Infra" or "IT-Automation".​
+
+    Description: Optional summary (e.g., "Infrastructure automation team").​
+
+    Click Save. A Default organization exists, but create your own for isolation.​
+
+Create New User
+
+Go to Users → Add.
+
+    Username: Unique name (e.g., "netbox-admin").​
+
+    Password: Set secure password (auto-generated option available).
+
+    Email: Valid email address.
+
+    Organization: Select your new organization from dropdown.​
+
+    Roles: Assign "Member" or custom role; superusers get full access.​
+    Click Save and test login.
+
+
 ## Step 1: Create GitHub Credential
 
 Navigate to Credentials → Add → Source Control.
