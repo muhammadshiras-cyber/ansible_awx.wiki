@@ -8,9 +8,9 @@ GitHub repository ready
 
 For private repos: GitHub PAT (Personal Access Token) or SSH deploy key.
 
-## Before move to Git hub Create a organizations & user
+## Before move to Git hub Create a organizations & user in awx
 
-Create Organization
+### Create Organization
 
 Navigate to Organizations in the left sidebar → Add.
 
@@ -20,7 +20,7 @@ Navigate to Organizations in the left sidebar → Add.
 
     Click Save. A Default organization exists, but create your own for isolation.​
 
-Create New User
+### Create New User
 
 Go to Users → Add.
 
@@ -36,20 +36,15 @@ Go to Users → Add.
     Click Save and test login.
 
 
-## Step 1: Create GitHub Credential
+## Step 1: Create GitHub Credential (awx)
 
 Navigate to Credentials → Add → Source Control.
 
-    Name: GitHub Cred
+    Name: GitHubCred
 
     Organization: Select your org
 
-    Credential Type: GitHub Personal Access Token
-
-    Username: Your GitHub username
-
-    Token Key: Paste PAT (generate at GitHub Settings → Developer settings → Personal access tokens → Fine-grained or Classic, with repo scope).​​
-    Alternatively, for SSH: Use Source Control type with private key pasted in SSH Private Key 
+ Credential Type : Source control(for integrating to github)
 
 ## Step 2: Create Project
 
@@ -59,15 +54,15 @@ Go to Projects → Add.
 
     Organization: Same as credential
 
-    SCM Type: Git
+    Source Control Type: Git
 
-    SCM URL: https://github.com/muhammadshiras-cyber/netbox.git (or git@github.com:muhammadshiras-cyber/netbox.git for SSH)
+    Source Control URL: https://github.com/muhammadshiras-cyber/netbox.git (or git@github.com:muhammadshiras-cyber/netbox.git for SSH)
 
     SCM Credential: Select your GitHub Cred
 
-    SCM Branch: main (or default branch)
+   Source Control Branch: main (or default branch)
 
-    SCM Update Options: Check Clean and Update on Launch for freshness.​​
+  
     Click Create.​
 
 ## Step 3: Sync and Verify
