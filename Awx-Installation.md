@@ -97,4 +97,6 @@ kubectl logs -f deployment/awx-operator-controller-manager -c awx-manager -n awx
  http://<your-server-ip>:32000
  
  #Username: admin
- #Password: (from previous step)
+ #Password: (from previous step) ==>give the passcode generated on step 15
+<img width="1902" height="923" alt="image" src="https://github.com/user-attachments/assets/03f84bf4-ca91-4575-8e5a-f09806898e44" />
+
