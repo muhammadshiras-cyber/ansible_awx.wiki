@@ -72,6 +72,7 @@ Credentials → Add → Source Control (or Machine for broader use):
     SSH Certificate / Username: Leave blank
 
     Save.
+<img width="1618" height="815" alt="image" src="https://github.com/user-attachments/assets/c02d2d56-0da0-45d6-a6f5-2db26a4a3575" />
 
 ## Update Project with SSH URL
 
@@ -90,7 +91,8 @@ Projects → Edit your project:
 Source control URL
 <img width="1305" height="542" alt="image" src="https://github.com/user-attachments/assets/64fe01ad-3b28-4489-9de6-7805d1595f80" />
 
-
+<img width="1626" height="532" alt="image" src="https://github.com/user-attachments/assets/fd10e5ec-0b81-442a-9b4e-50eaa95d3d57" />
+<img width="1616" height="500" alt="image" src="https://github.com/user-attachments/assets/7071d59e-4ac4-4546-8f4b-dc9721d23e46" />
 
 
 ## AWX Project Sync Flow
